@@ -1,70 +1,99 @@
-# Getting Started with Create React App
+# 🌌 Oorvi Kulshreshtha — Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A space-themed personal portfolio showcasing my ML, Frontend, and AI projects.
 
-## Available Scripts
+🔗 **Live:** [oorvi-portfolio.vercel.app](https://oorvi-portfolio.vercel.app/)
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## ✨ Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Animated starfield background with twinkling stars
+- Floating planet with orbiting moon in hero
+- Frosted glass navbar on scroll
+- Tabbed project sections — ML · Frontend · AI/GenAI
+- Hover animations on project and skill cards
+- Fully responsive layout
+- Deployed on Vercel
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🗂️ Sections
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| Section | What's inside |
+|---|---|
+| **Hero** | Name, tagline, CTA buttons, social links |
+| **About** | Bio, CGPA, project count, graduation year |
+| **Projects** | ML, Frontend, AI projects with live + GitHub links |
+| **Skills** | Python, MERN, Scikit-learn, LLM APIs, and more |
+| **Contact** | Email, LinkedIn, GitHub |
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🛠️ Tech Stack
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- **React.js** — component-based UI
+- **CSS-in-JS** — inline styles + keyframe animations
+- **Plus Jakarta Sans** — Google Fonts
+- **Vercel** — deployment
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 🚀 Run Locally
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+git clone https://github.com/oorrvii/oorvi-portfolio.git
+cd oorvi-portfolio
+npm install
+npm start
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 📁 Project Structure
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```
+oorvi-portfolio/
+├── src/
+│   └── App.js        ← entire portfolio lives here
+├── public/
+├── package.json
+└── README.md
+```
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🔄 How to Update
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+**Add a new project** → open `src/App.js` and add to the relevant array:
 
-### Code Splitting
+```js
+// ML projects
+const ML_PROJECTS = [
+  {
+    title: "Your New Project",
+    desc: "What it does.",
+    tags: ["Tag1", "Tag2"],
+    live: "https://your-live-link.com",
+    github: "https://github.com/oorrvii/your-repo",
+    accent: "#818cf8",
+  },
+  // ...existing projects
+];
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Then push to GitHub — Vercel auto-redeploys 🚀
 
-### Analyzing the Bundle Size
+```bash
+git add .
+git commit -m "added new project - your project name"
+git push
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## 👩‍💻 Author
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+**Oorvi Kulshreshtha** — B.Tech CSE, Hindustan College of Science & Technology (2028)
 
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+[GitHub](https://github.com/oorrvii) · [LinkedIn](https://www.linkedin.com/in/oorvi-kulshreshtha-a807a1313) · [Email](mailto:oorvikulshreshtha15@gmail.com)
