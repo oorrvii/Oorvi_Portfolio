@@ -13,6 +13,14 @@ const NAV = ["About", "Projects", "Skills", "Contact"];
 
 const ML_PROJECTS = [
   {
+    title: "FinShield",
+    desc: "ML-powered risk-screening platform for predatory instant-loan apps. Logistic Regression classifier trained on a self-scraped & labeled dataset of 80+ real lending apps (RBI flagged apps + RBI-registered NBFCs as ground truth), achieving 88% accuracy and 0.937 ROC-AUC — with full explainability behind every score. Built for Brainwave 2026 hackathon.",
+    tags: ["Logistic Regression", "NLP / VADER", "Scikit-learn", "Streamlit"],
+    live: "https://finshield---loan-app-detectorgit-bywwrgim8e5mbnpnzn3qme.streamlit.app/",
+    github: "https://github.com/oorrvii",
+    accent: "#f87171",
+  },
+  {
     title: "FraudShield",
     desc: "Real-time credit card fraud detector trained on 284,807 transactions. Handles extreme class imbalance (0.17%) with 93% precision and 0.86 F1 score.",
     tags: ["Random Forest", "Scikit-learn", "Streamlit"],
@@ -316,7 +324,7 @@ export default function Portfolio() {
               Currently deep in Machine Learning — classification, regression, and everything in between. Next stop: deep learning, AI engineering, and agentic systems. I don't just want to learn algorithms. I want to build things people can actually use.
             </p>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "0.8rem", marginTop: "1.5rem" }}>
-              {[{ n: "8.0", l: "CGPA" }, { n: "8+", l: "Projects" }, { n: "3+", l: "Domains" }, { n: "2028", l: "Graduating" }].map((s) => (
+              {[{ n: "8.0", l: "CGPA" }, { n: "9+", l: "Projects" }, { n: "3+", l: "Domains" }, { n: "2028", l: "Graduating" }].map((s) => (
                 <div key={s.l} style={{ background: "rgba(129,140,248,0.06)", border: "1px solid rgba(129,140,248,0.1)", borderRadius: 10, padding: "1rem", textAlign: "center" }}>
                   <div style={{ fontSize: "1.6rem", fontWeight: 800, color: "#a5b4fc", letterSpacing: "-0.03em" }}>{s.n}</div>
                   <div style={{ fontSize: "0.62rem", fontWeight: 600, color: "#374151", letterSpacing: "0.08em", textTransform: "uppercase", marginTop: 2 }}>{s.l}</div>
