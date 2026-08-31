@@ -13,6 +13,14 @@ const NAV = ["About", "Projects", "Skills", "Contact"];
 
 const ML_PROJECTS = [
   {
+    title: "CreditSight",
+    desc: "Alternative credit scoring model for the credit-invisible — gig workers, daily-wage earners, first-time earners — using behavioral signals like payment regularity, spending discipline, and income stability instead of formal credit history. Every score ships with a plain-language explanation, for both individual users and banks/NBFCs reviewing batches with an adjustable approval threshold.",
+    tags: ["Alternative Credit Scoring", "Explainable ML", "Scikit-learn", "Streamlit"],
+    live: "https://creditsightt.streamlit.app/",
+    github: "https://github.com/oorrvii",
+    accent: "#2dd4bf",
+  },
+  {
     title: "FinShield",
     desc: "ML-powered risk-screening platform for predatory instant-loan apps. Logistic Regression classifier trained on a self-scraped & labeled dataset of 80+ real lending apps (RBI flagged apps + RBI-registered NBFCs as ground truth), achieving 88% accuracy and 0.937 ROC-AUC — with full explainability behind every score. Built for Brainwave 2026 hackathon.",
     tags: ["Logistic Regression", "NLP / VADER", "Scikit-learn", "Streamlit"],
@@ -35,14 +43,6 @@ const ML_PROJECTS = [
     live: "https://breastcancerclassifier-z2j9ti8kzusqgtgxvqqd8f.streamlit.app/",
     github: "https://github.com/oorrvii",
     accent: "#c084fc",
-  },
-  {
-    title: "House Price Predictor",
-    desc: "Regression model predicting house prices based on key features. Built with scikit-learn and deployed as an interactive Streamlit web app.",
-    tags: ["Regression", "Scikit-learn", "Streamlit"],
-    live: "https://house-price-predictor-qjas3djvmmnrnsrg3wjsz9.streamlit.app/",
-    github: "https://github.com/oorrvii",
-    accent: "#60a5fa",
   },
   {
     title: "Customer Segmentation using RFM Analysis & K-Means Clustering",
@@ -113,6 +113,17 @@ const AI_PROJECTS = [
     live: "#",
     github: "https://github.com/oorrvii/GenAI_Workshop",
     accent: "#a78bfa",
+  },
+];
+
+const FREELANCE_PROJECTS = [
+  {
+    title: "Stickbe",
+    desc: "E-commerce platform designed and built for a client, with product browsing, cart flow, and email-based order/contact handling.",
+    tags: ["React", "EmailJS", "Vercel"],
+    live: "https://stick-be-iota.vercel.app/",
+    github: "https://github.com/oorrvii",
+    accent: "#facc15",
   },
 ];
 
@@ -205,6 +216,7 @@ export default function Portfolio() {
   const [hoveredML, setHoveredML] = useState(null);
   const [hoveredFE, setHoveredFE] = useState(null);
   const [hoveredAI, setHoveredAI] = useState(null);
+  const [hoveredFreelance, setHoveredFreelance] = useState(null);
   const [hoveredSkill, setHoveredSkill] = useState(null);
   const [tab, setTab] = useState("ml");
 
@@ -216,9 +228,9 @@ export default function Portfolio() {
 
   const scrollTo = (id) => document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
 
-  const tabProjects = tab === "ml" ? ML_PROJECTS : tab === "frontend" ? FRONTEND_PROJECTS : AI_PROJECTS;
-  const tabHovered = tab === "ml" ? hoveredML : tab === "frontend" ? hoveredFE : hoveredAI;
-  const tabSetHovered = tab === "ml" ? setHoveredML : tab === "frontend" ? setHoveredFE : setHoveredAI;
+  const tabProjects = tab === "ml" ? ML_PROJECTS : tab === "frontend" ? FRONTEND_PROJECTS : tab === "ai" ? AI_PROJECTS : FREELANCE_PROJECTS;
+  const tabHovered = tab === "ml" ? hoveredML : tab === "frontend" ? hoveredFE : tab === "ai" ? hoveredAI : hoveredFreelance;
+  const tabSetHovered = tab === "ml" ? setHoveredML : tab === "frontend" ? setHoveredFE : tab === "ai" ? setHoveredAI : setHoveredFreelance;
 
   return (
     <>
@@ -343,7 +355,7 @@ export default function Portfolio() {
 
           {/* Tabs */}
           <div style={{ display: "flex", gap: "0.5rem", marginBottom: "1.5rem" }}>
-            {[{ key: "ml", label: "ML / Data Science" }, { key: "frontend", label: "Frontend" }, { key: "ai", label: "AI / GenAI" }].map((t) => (
+            {[{ key: "ml", label: "ML / Data Science" }, { key: "frontend", label: "Frontend" }, { key: "ai", label: "AI / GenAI" }, { key: "freelance", label: "Freelance" }].map((t) => (
               <button key={t.key} onClick={() => setTab(t.key)}
                 style={{
                   background: tab === t.key ? "rgba(129,140,248,0.15)" : "transparent",
